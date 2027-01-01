@@ -1,0 +1,26 @@
+schema: "0.1.0"
+id: json-transform
+version: 1.0.0
+category: practice
+description: Read orders, filter and aggregate them, and write the result as JSON.
+algorithm: >-
+  Parse the orders into objects, keep paid orders, and aggregate by category
+  and customer as specified in README.md.
+libraries:
+  - A widely used JSON library of the language
+sizes:
+  S:
+    args: []
+    stdin: S/input.json
+    checks:
+      - source: stdout
+        type: json
+        expected: S/expected.json
+  # M is added when pilot run times are known.
+  L:
+    args: []
+    stdin: L/input.json
+    checks:
+      - source: stdout
+        type: json
+        expected: L/expected.json
