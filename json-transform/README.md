@@ -27,4 +27,4 @@ One JSON object on standard output:
 | Size | Orders | SHA-256 of the input |
 |---|---|---|
 | S | 1,000 | `757587c27fae527ff32c90650ad5114103550edb565d325b5807a0ce5f78ff9a` |
-| L | 500,000 | `d487331ef21d6b436cb963c5587d33001e0b3267427c5357e6e429ac12de32c5` |
+| L | 100,000 | `7d356ba425a557097a0a0c0c258d02ebeb9998da56fe6f6c46719cd140d145e1` |
