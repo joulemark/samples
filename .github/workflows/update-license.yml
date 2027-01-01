@@ -1,0 +1,16 @@
+name: Update license year
+
+on:
+  schedule:
+    - cron: "0 6 1 1 *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  license:
+    name: Update the copyright year
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: joulemark/pipelines/.github/workflows/update-license.yml@ca435938a0ca2c0ad66257c7a1d0578cd8e51182
