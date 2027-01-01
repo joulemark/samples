@@ -3,8 +3,6 @@
   <img src="https://raw.githubusercontent.com/joulemark/.github/main/assets/logo/lockup-horizontal-on-light.svg" alt="Joulemark" width="280">
 </picture>
 
-# samples
-
 Task definitions, inputs, and expected output of the Joulemark benchmarks.
 
 ## Contains
