@@ -1,16 +1,31 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joulemark/.github/main/assets/logo/lockup-horizontal-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/joulemark/.github/main/assets/logo/lockup-horizontal-on-light.svg" alt="Joulemark" width="280">
+</picture>
+
 # samples
 
-Task definitions and input files for the Joulemark benchmarks.
+Task definitions, inputs, and expected output of the Joulemark benchmarks.
 
-Part of [Joulemark](https://github.com/joulemark): energy benchmarks that stay current.
+## Contains
 
-This repository is being set up.
+- [Task schema](schemas/task.schema.json) and [its checks](schemas/README.md)
+- [`n-body`](tasks/n-body/README.md)
+- [`binary-trees`](tasks/binary-trees/README.md)
+- [`json-transform`](tasks/json-transform/README.md), synthetic data only
+
+## Does not contain
+
+- Benchmark programs: `language-<name>` repositories
+- Results: [`results`](https://github.com/joulemark/results)
+- Real personal or customer data
+
+## Status
+
+The three pilot tasks are defined in sizes S and L. Size M and the validation tool are missing.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](https://github.com/joulemark/samples/blob/main/LICENSE).
 
-## Layout
-
-- `schemas/`: task definition schema and its documentation
-- `tasks/<task>/`: definition, specification, inputs, and expected output of one task
+The Joulemark name and logo are all rights reserved, see [NOTICE](https://github.com/joulemark/.github/blob/main/NOTICE.md).
