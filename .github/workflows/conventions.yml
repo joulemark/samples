@@ -1,0 +1,15 @@
+name: Conventions
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  commits:
+    name: Conventional Commits
+    uses: joulemark/pipelines/.github/workflows/commit-lint.yml@33b94961ed3ecfc30baf1d67ffd71a5a2d10328b
