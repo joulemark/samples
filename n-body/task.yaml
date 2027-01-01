@@ -10,10 +10,16 @@ libraries: []
 sizes:
   S:
     args: ["1000"]
-    expected: S/expected.txt
+    checks:
+      - source: stdout
+        type: numbers
+        expected: S/expected.txt
+        tolerance: 1.0e-8
   # M is added when pilot run times are known.
   L:
     args: ["50000000"]
-    expected: L/expected.txt
-validation:
-  tolerance: 1.0e-8
+    checks:
+      - source: stdout
+        type: numbers
+        expected: L/expected.txt
+        tolerance: 1.0e-8
