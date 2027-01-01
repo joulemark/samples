@@ -9,3 +9,8 @@ This repository is being set up.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Layout
+
+- `schemas/`: task definition schema and its documentation
+- `tasks/<task>/`: definition, specification, inputs, and expected output of one task

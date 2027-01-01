@@ -22,7 +22,7 @@ One JSON object on standard output:
 
 ## Files
 
-`generate.py <count>` writes the input with a fixed seed. All inputs are committed.
+All inputs are committed. They were generated with a fixed seed; the generator is in the Git history.
 
 | Size | Orders | SHA-256 of the input |
 |---|---|---|
