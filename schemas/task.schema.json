@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://joulemark.dev/schemas/task/0.1.0",
+  "title": "Joulemark task definition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "version", "category", "description", "algorithm", "libraries", "sizes", "validation"],
+  "properties": {
+    "schema": { "const": "0.1.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "category": { "enum": ["original", "core", "practice"] },
+    "description": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "algorithm": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "libraries": {
+      "description": "Permitted libraries beyond the standard library",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 128 },
+      "uniqueItems": true
+    },
+    "sizes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["S", "L"],
+      "properties": { "S": { "$ref": "#/$defs/size" }, "M": { "$ref": "#/$defs/size" }, "L": { "$ref": "#/$defs/size" } }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tolerance"],
+      "properties": { "tolerance": { "type": "number", "minimum": 0, "description": "Absolute tolerance for numbers; 0 means exact match" } }
+    }
+  },
+  "$defs": {
+    "path": { "type": "string", "pattern": "^(S|M|L)/[A-Za-z0-9_-][A-Za-z0-9._-]{0,127}$" },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["args", "expected"],
+      "properties": {
+        "args": { "description": "Command line arguments", "type": "array", "maxItems": 16, "items": { "type": "string", "maxLength": 128 } },
+        "stdin": { "$ref": "#/$defs/path", "description": "File passed on standard input" },
+        "expected": { "$ref": "#/$defs/path" }
+      }
+    }
+  }
+}
