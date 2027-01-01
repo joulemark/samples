@@ -22,9 +22,9 @@ One JSON object on standard output:
 
 ## Files
 
-`generate.py <count>` writes the input with a fixed seed. `L/input.json` is not committed.
+`generate.py <count>` writes the input with a fixed seed. All inputs are committed.
 
 | Size | Orders | SHA-256 of the input |
 |---|---|---|
 | S | 1,000 | `757587c27fae527ff32c90650ad5114103550edb565d325b5807a0ce5f78ff9a` |
-| L | 100,000 | `7d356ba425a557097a0a0c0c258d02ebeb9998da56fe6f6c46719cd140d145e1` |
+| L | 250,000 | `8b6dbc9cb839fba4306b1da8d8d14b1b81dd2f333bc73b77acbc95f40c49c058` |
