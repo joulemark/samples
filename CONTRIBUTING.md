@@ -15,7 +15,7 @@ All contributions follow the rules below, so that every Joulemark repository wor
 
 ## Task inputs
 
-Every value that determines the workload is an input: a command line argument in `task.yaml` or an input file. Implementations never embed it.
+Every value that determines the workload is an input: a command line argument in `task.yaml` or an input file. Implementations never embed it. This covers sizes, physical constants and start values, iteration counts, depth parameters, result limits, and filters. Fixed formulas and rules of an algorithm are part of its specification. The task README states the format and the bounds of every input.
 
 ## Repository layout
 

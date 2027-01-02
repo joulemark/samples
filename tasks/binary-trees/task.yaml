@@ -1,15 +1,17 @@
 schema: "0.1.0"
 id: binary-trees
-version: 1.0.0
+version: 2.0.0
 category: original
 description: Allocate and release many binary trees.
 algorithm: >-
-  Build and walk perfect binary trees as specified in README.md.
+  Build and walk perfect binary trees as specified in README.md. Read the
+  depth parameters from standard input.
   Print the node counts per depth.
 libraries: []
 sizes:
   S:
     args: ["10"]
+    stdin: S/input.txt
     checks:
       - source: stdout
         type: text
@@ -17,6 +19,7 @@ sizes:
   # M is added when pilot run times are known.
   L:
     args: ["21"]
+    stdin: L/input.txt
     checks:
       - source: stdout
         type: text
