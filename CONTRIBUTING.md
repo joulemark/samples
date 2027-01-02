@@ -13,11 +13,15 @@ All contributions follow the rules below, so that every Joulemark repository wor
 - Do not change repository settings, workflows, or shared configuration files unless the issue asks for it.
 - Contributions are licensed under the license of this repository.
 
+## Task inputs
+
+Every value that determines the workload is an input: a command line argument in `task.yaml` or an input file. Implementations never embed it.
+
 ## Repository layout
 
 | Path | Content |
 |---|---|
-| `tasks/<task>/` | Definition, description, and expected output of one task |
+| `tasks/<task>/` | Definition, description, inputs, and expected output of one task |
 | `schemas/` | Task schema and its checks |
 | `.github/workflows/` | GitHub Actions workflows |
 
