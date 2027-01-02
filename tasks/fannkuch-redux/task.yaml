@@ -1,0 +1,23 @@
+schema: "0.1.0"
+id: fannkuch-redux
+version: 1.0.0
+category: original
+description: Flip the leading elements of every permutation of a small array.
+algorithm: >-
+  Visit all permutations in the order specified in README.md and count the
+  flips of each. Print the alternating sum of the counts and the maximum.
+libraries: []
+sizes:
+  S:
+    args: ["7"]
+    checks:
+      - source: stdout
+        type: text
+        expected: S/expected.txt
+  # M is added when pilot run times are known.
+  L:
+    args: ["12"]
+    checks:
+      - source: stdout
+        type: text
+        expected: L/expected.txt

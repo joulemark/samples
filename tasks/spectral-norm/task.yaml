@@ -1,0 +1,25 @@
+schema: "0.1.0"
+id: spectral-norm
+version: 1.0.0
+category: original
+description: Approximate the spectral norm of an infinite matrix with the power method.
+algorithm: >-
+  Apply the matrix and its transpose to a vector for 10 repetitions as specified
+  in README.md, computing matrix elements on demand. Print the norm estimate.
+libraries: []
+sizes:
+  S:
+    args: ["100"]
+    checks:
+      - source: stdout
+        type: numbers
+        expected: S/expected.txt
+        tolerance: 1.0e-8
+  # M is added when pilot run times are known.
+  L:
+    args: ["5500"]
+    checks:
+      - source: stdout
+        type: numbers
+        expected: L/expected.txt
+        tolerance: 1.0e-8
