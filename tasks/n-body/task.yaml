@@ -1,15 +1,17 @@
 schema: "0.1.0"
 id: n-body
-version: 1.0.0
+version: 2.0.0
 category: original
 description: Simulate the orbits of the Sun and the four Jovian planets.
 algorithm: >-
-  Symplectic integrator with a time step of 0.01 as specified in README.md.
+  Symplectic integrator as specified in README.md. Read the time step,
+  constants, and bodies from standard input.
   Print the total energy before and after the given number of steps.
 libraries: []
 sizes:
   S:
     args: ["1000"]
+    stdin: S/input.txt
     checks:
       - source: stdout
         type: numbers
@@ -18,6 +20,7 @@ sizes:
   # M is added when pilot run times are known.
   L:
     args: ["50000000"]
+    stdin: L/input.txt
     checks:
       - source: stdout
         type: numbers
