@@ -11,6 +11,8 @@ Task definitions, inputs, and expected output of the Joulemark benchmarks.
 - [`n-body`](tasks/n-body/README.md)
 - [`binary-trees`](tasks/binary-trees/README.md)
 - [`json-transform`](tasks/json-transform/README.md), synthetic data only
+- [`fannkuch-redux`](tasks/fannkuch-redux/README.md)
+- [`spectral-norm`](tasks/spectral-norm/README.md)
 
 ## Does not contain
 
@@ -20,7 +22,7 @@ Task definitions, inputs, and expected output of the Joulemark benchmarks.
 
 ## Status
 
-The three pilot tasks are defined in sizes S and L. Size M and the validation tool are missing.
+The three pilot tasks and two further original tasks are defined in sizes S and L. Size M and the validation tool are missing.
 
 ## License
 
